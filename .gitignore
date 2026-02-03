@@ -1,6 +1,7 @@
 # Binary
 claude-worktree
 claude-worktree.exe
+dist/
 
 # IDE
 .idea/
