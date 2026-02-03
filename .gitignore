@@ -1,0 +1,21 @@
+# Binary
+claude-worktree
+claude-worktree.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+
+# Go
+vendor/
+
+# Environment
+.env
+
+# Notes
+chat.md
